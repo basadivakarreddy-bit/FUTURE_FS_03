@@ -2,7 +2,7 @@
 
 A high-end, visual-first digital experience designed for **Invas Multicuisine Restaurant**. This website combines modern aesthetics with robust functionality to deliver a premium brand presence.
 
-## ✨ Key Feature😀😀
+## ✨ Key Features
 
 - **🏆 Premium Design**: Sophisticated dark-mode aesthetic with gold accents and glassmorphism UI elements.
 - **🖼️ Visual Menu**: Interactive menu tabs (Starters, Main Course, Desserts) with high-resolution food photography and stylized dietary tags.
